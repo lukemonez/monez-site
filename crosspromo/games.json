@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "com.monez.seashellsuites",
+      "on": true,
+      "order": 1,
+      "name": {
+        "en": "Seashell Suites: Hotel Match",
+        "ko": "Seashell Suites: Hotel Match",
+        "es": "Seashell Suites: Hotel Match",
+        "pt": "Seashell Suites: Hotel Match",
+        "de": "Seashell Suites: Hotel Match"
+      },
+      "text": {
+        "en": "Match tiles and restore a seaside hotel!",
+        "ko": "블록을 맞추고 해변 호텔을 꾸며요!",
+        "es": "¡Combina fichas y renueva un hotel junto al mar!",
+        "pt": "Combine peças e reforme um hotel à beira-mar!",
+        "de": "Kombiniere Steine und renoviere ein Strandhotel!"
+      },
+      "icon": "img/seashell_icon_v4b.png",
+      "banner": "img/seashell_banner_v4.png",
+      "android": "https://play.google.com/store/apps/details?id=com.monez.seashellsuites"
+    },
+    {
+      "id": "com.monez.pluffytales",
+      "on": true,
+      "order": 2,
+      "name": {
+        "en": "Pluffy Tales: Plush Sort",
+        "ko": "Pluffy Tales: 인형 정리 퍼즐",
+        "es": "Pluffy Tales: Plush Sort",
+        "pt": "Pluffy Tales: Plush Sort",
+        "de": "Pluffy Tales: Plush Sort"
+      },
+      "text": {
+        "en": "Sort plushies by three and finish a pop-up storybook!",
+        "ko": "인형 셋을 모아 정리하고 동화 팝업북을 완성해요!",
+        "es": "¡Junta tres peluches iguales y completa un libro de cuentos!",
+        "pt": "Junte três pelúcias iguais e complete um livro de contos!",
+        "de": "Sortiere je drei Plüschtiere und fülle ein Märchenbuch!"
+      },
+      "icon": "img/pluffytales_icon.png",
+      "banner": "img/pluffytales_banner.png",
+      "android": "https://play.google.com/store/apps/details?id=com.monez.pluffytales"
+    },
+    {
+      "id": "com.monez.pluffy",
+      "on": true,
+      "order": 3,
+      "name": {
+        "en": "Pluffy: Plush Claw Merge",
+        "ko": "Pluffy: 인형 뽑기 머지",
+        "es": "Pluffy: Plush Claw Merge",
+        "pt": "Pluffy: Plush Claw Merge",
+        "de": "Pluffy: Plush Claw Merge"
+      },
+      "text": {
+        "en": "Merge plushies up to King Teddy!",
+        "ko": "같은 인형을 합쳐 킹 곰돌이까지!",
+        "es": "¡Une peluches hasta el Rey Osito!",
+        "pt": "Junte pelúcias até o Rei Ursinho!",
+        "de": "Vereine Plüschtiere bis zum König Teddy!"
+      },
+      "icon": "img/pluffy_icon.png",
+      "banner": "img/pluffy_banner.png",
+      "android": "https://play.google.com/store/apps/details?id=com.monez.pluffy"
+    }
+  ]
+}
