@@ -24,9 +24,31 @@
       "android": "https://play.google.com/store/apps/details?id=com.monez.seashellsuites"
     },
     {
-      "id": "com.monez.pluffytales",
+      "id": "com.monez.tumblesafari",
       "on": true,
       "order": 2,
+      "name": {
+        "en": "Tumble Safari: Animal Merge",
+        "ko": "텀블 사파리: 동물 머지",
+        "es": "Tumble Safari: Animal Merge",
+        "pt": "Tumble Safari: Animal Merge",
+        "de": "Tumble Safari: Animal Merge"
+      },
+      "text": {
+        "en": "Drop cute animals and merge your way up to the lion!",
+        "ko": "귀여운 동물을 떨어뜨려 합치고, 사자까지 키워 보세요!",
+        "es": "¡Suelta animalitos y fusiónalos hasta llegar al león!",
+        "pt": "Solte bichinhos fofos e combine até chegar ao leão!",
+        "de": "Lass süße Tiere fallen und verschmelze sie bis zum Löwen!"
+      },
+      "icon": "img/tumblesafari_icon.png",
+      "banner": "img/tumblesafari_banner.png",
+      "android": "https://play.google.com/store/apps/details?id=com.monez.tumblesafari"
+    },
+    {
+      "id": "com.monez.pluffytales",
+      "on": true,
+      "order": 3,
       "name": {
         "en": "Pluffy Tales: Plush Sort",
         "ko": "Pluffy Tales: 인형 정리 퍼즐",
@@ -48,7 +70,7 @@
     {
       "id": "com.monez.pluffy",
       "on": true,
-      "order": 3,
+      "order": 4,
       "name": {
         "en": "Pluffy: Plush Claw Merge",
         "ko": "Pluffy: 인형 뽑기 머지",
