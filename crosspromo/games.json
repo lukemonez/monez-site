@@ -24,9 +24,31 @@
       "android": "https://play.google.com/store/apps/details?id=com.monez.seashellsuites"
     },
     {
-      "id": "com.monez.pluffytales",
+      "id": "com.monez.juicybay",
       "on": true,
       "order": 2,
+      "name": {
+        "en": "Juicy Bay: Drink Shop Sort",
+        "ko": "Juicy Bay: Drink Shop Sort",
+        "es": "Juicy Bay: Drink Shop Sort",
+        "pt": "Juicy Bay: Drink Shop Sort",
+        "de": "Juicy Bay: Drink Shop Sort"
+      },
+      "text": {
+        "en": "Sort colorful drinks and grow your little beach shop!",
+        "ko": "음료를 색깔별로 정리하고 바닷가 가게를 키워요!",
+        "es": "¡Ordena bebidas de colores y haz crecer tu tienda!",
+        "pt": "Organize bebidas coloridas e faça sua lojinha crescer!",
+        "de": "Sortiere bunte Drinks und bau deinen Strandladen aus!"
+      },
+      "icon": "img/juicybay_icon.png",
+      "banner": "img/juicybay_banner.png",
+      "android": "https://play.google.com/store/apps/details?id=com.monez.juicybay"
+    },
+    {
+      "id": "com.monez.pluffytales",
+      "on": true,
+      "order": 3,
       "name": {
         "en": "Pluffy Tales: Plush Sort",
         "ko": "Pluffy Tales: 인형 정리 퍼즐",
@@ -48,7 +70,7 @@
     {
       "id": "com.monez.pluffy",
       "on": true,
-      "order": 3,
+      "order": 4,
       "name": {
         "en": "Pluffy: Plush Claw Merge",
         "ko": "Pluffy: 인형 뽑기 머지",
