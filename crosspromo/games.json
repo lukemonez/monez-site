@@ -2,31 +2,9 @@
   "version": 1,
   "games": [
     {
-      "id": "com.monez.seashellsuites",
-      "on": true,
-      "order": 1,
-      "name": {
-        "en": "Seashell Suites: Hotel Match",
-        "ko": "Seashell Suites: Hotel Match",
-        "es": "Seashell Suites: Hotel Match",
-        "pt": "Seashell Suites: Hotel Match",
-        "de": "Seashell Suites: Hotel Match"
-      },
-      "text": {
-        "en": "Match tiles and restore a seaside hotel!",
-        "ko": "블록을 맞추고 해변 호텔을 꾸며요!",
-        "es": "¡Combina fichas y renueva un hotel junto al mar!",
-        "pt": "Combine peças e reforme um hotel à beira-mar!",
-        "de": "Kombiniere Steine und renoviere ein Strandhotel!"
-      },
-      "icon": "img/seashell_icon_v4b.png",
-      "banner": "img/seashell_banner_v4.png",
-      "android": "https://play.google.com/store/apps/details?id=com.monez.seashellsuites"
-    },
-    {
       "id": "com.monez.juicybay",
       "on": true,
-      "order": 2,
+      "order": 1,
       "name": {
         "en": "Juicy Bay: Drink Shop Sort",
         "ko": "Juicy Bay: Drink Shop Sort",
@@ -44,6 +22,28 @@
       "icon": "img/juicybay_icon.png",
       "banner": "img/juicybay_banner.png",
       "android": "https://play.google.com/store/apps/details?id=com.monez.juicybay"
+    },
+    {
+      "id": "com.monez.seashellsuites",
+      "on": true,
+      "order": 2,
+      "name": {
+        "en": "Seashell Suites: Hotel Match",
+        "ko": "Seashell Suites: Hotel Match",
+        "es": "Seashell Suites: Hotel Match",
+        "pt": "Seashell Suites: Hotel Match",
+        "de": "Seashell Suites: Hotel Match"
+      },
+      "text": {
+        "en": "Match tiles and restore a seaside hotel!",
+        "ko": "블록을 맞추고 해변 호텔을 꾸며요!",
+        "es": "¡Combina fichas y renueva un hotel junto al mar!",
+        "pt": "Combine peças e reforme um hotel à beira-mar!",
+        "de": "Kombiniere Steine und renoviere ein Strandhotel!"
+      },
+      "icon": "img/seashell_icon_v4b.png",
+      "banner": "img/seashell_banner_v4.png",
+      "android": "https://play.google.com/store/apps/details?id=com.monez.seashellsuites"
     },
     {
       "id": "com.monez.pluffytales",
@@ -88,6 +88,21 @@
       "icon": "img/pluffy_icon.png",
       "banner": "img/pluffy_banner.png",
       "android": "https://play.google.com/store/apps/details?id=com.monez.pluffy"
+    }
+  ],
+  "hosts": [
+    {
+      "id": "com.monez.pluffy",
+      "games": [
+        {
+          "id": "com.monez.seashellsuites",
+          "order": 1
+        },
+        {
+          "id": "com.monez.juicybay",
+          "order": 2
+        }
+      ]
     }
   ]
 }
