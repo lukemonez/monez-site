@@ -203,3 +203,6 @@ triplelift.com, 14594, RESELLER, 6c33edb13117fd86
 sharethrough.com, 3713, RESELLER, d53b998a7bd4ecd2
 my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
 undertone.com, 4108, RESELLER
+
+# Meta Audience Network
+facebook.com, 1079323436377489, RESELLER, c3e20eee3f780d68
