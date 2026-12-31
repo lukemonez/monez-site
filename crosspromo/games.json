@@ -2,9 +2,31 @@
   "version": 1,
   "games": [
     {
-      "id": "com.monez.juicybay",
+      "id": "com.monez.ruinsblast",
       "on": true,
       "order": 1,
+      "name": {
+        "en": "Ruins Blast",
+        "ko": "Ruins Blast",
+        "es": "Ruins Blast",
+        "pt": "Ruins Blast",
+        "de": "Ruins Blast"
+      },
+      "text": {
+        "en": "Match 3 and explore lost ruins with a clumsy hero!",
+        "ko": "블록 셋을 맞추고 허당 고고학자와 유적을 탐험해요!",
+        "es": "¡Combina 3 y explora ruinas con un héroe muy torpe!",
+        "pt": "Combine 3 e explore ruínas com um herói atrapalhado!",
+        "de": "Kombiniere 3 und erkunde Ruinen mit einem Tollpatsch!"
+      },
+      "icon": "img/ruinsblast_icon.png",
+      "banner": "img/ruinsblast_banner.png",
+      "android": "https://play.google.com/store/apps/details?id=com.monez.ruinsblast"
+    },
+    {
+      "id": "com.monez.juicybay",
+      "on": true,
+      "order": 2,
       "name": {
         "en": "Juicy Bay: Drink Shop Sort",
         "ko": "Juicy Bay: Drink Shop Sort",
@@ -26,7 +48,7 @@
     {
       "id": "com.monez.seashellsuites",
       "on": true,
-      "order": 2,
+      "order": 3,
       "name": {
         "en": "Seashell Suites: Hotel Match",
         "ko": "Seashell Suites: Hotel Match",
@@ -48,7 +70,7 @@
     {
       "id": "com.monez.pluffytales",
       "on": true,
-      "order": 3,
+      "order": 4,
       "name": {
         "en": "Pluffy Tales: Plush Sort",
         "ko": "Pluffy Tales: 인형 정리 퍼즐",
@@ -70,7 +92,7 @@
     {
       "id": "com.monez.pluffy",
       "on": true,
-      "order": 4,
+      "order": 5,
       "name": {
         "en": "Pluffy: Plush Claw Merge",
         "ko": "Pluffy: 인형 뽑기 머지",
@@ -95,12 +117,67 @@
       "id": "com.monez.pluffy",
       "games": [
         {
+          "id": "com.monez.ruinsblast",
+          "order": 1
+        },
+        {
+          "id": "com.monez.seashellsuites",
+          "order": 2
+        },
+        {
+          "id": "com.monez.juicybay",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "com.monez.seashellsuites",
+      "games": [
+        {
+          "id": "com.monez.ruinsblast",
+          "order": 1
+        },
+        {
+          "id": "com.monez.juicybay",
+          "order": 2
+        },
+        {
+          "id": "com.monez.pluffytales",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "com.monez.juicybay",
+      "games": [
+        {
+          "id": "com.monez.ruinsblast",
+          "order": 1
+        },
+        {
+          "id": "com.monez.seashellsuites",
+          "order": 2
+        },
+        {
+          "id": "com.monez.pluffytales",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "com.monez.ruinsblast",
+      "games": [
+        {
           "id": "com.monez.seashellsuites",
           "order": 1
         },
         {
           "id": "com.monez.juicybay",
           "order": 2
+        },
+        {
+          "id": "com.monez.pluffytales",
+          "order": 3
         }
       ]
     }
